@@ -7,7 +7,7 @@
 * 2013-09-18: [A brief introduction to scalaz-stream](http://www.slideshare.net/FrankThomas5/main-26333362) slides by [Frank S. Thomas]
 * 2013-09-11: [Actors are overly nondeterminstic](http://pchiusano.blogspot.com/2013/09/actors-are-overly-nondeterminstic.html) blog post by [Paul Chiusano]
 * 2013-08-21: [Scalaz-Stream Plug'n'Play2 Iteratee/WS + Recursive Streaming](http://mandubian.com/2013/08/21/playztream/) blog post by [Pascal Voitot]
-* 2013-07-31 [http://pchiusano.blogspot.de/2013/07/runtime-specialization-unboxing-and.html](http://pchiusano.blogspot.de/2013/07/runtime-specialization-unboxing-and.html) blog post by [Paul Chiusano]
+* 2013-07-31: [Runtime specialization, unboxing, and getting good performance from scalaz-stream](http://pchiusano.blogspot.com/2013/07/runtime-specialization-unboxing-and.html) blog post by [Paul Chiusano]
 * 2013-02-08: [Advanced Stream Processing in Scala](http://www.youtube.com/watch?v=8fC2V9HX_m8) talk by [Paul Chiusano]
 
 [Chris Stucchio]: https://github.com/stucchio
