@@ -3,6 +3,7 @@
 * 2014-02-13: [ZPark-Ztream: Driving Spark Distributed Stream With Scalaz-Stream](http://mandubian.com/2014/02/13/zpark/) blog post by [Pascal Voitot]
 * 2014-01-17: [Scalaz-Stream is the new kid on the block...](http://www.ustream.tv/recorded/42802705) talk by [Pascal Voitot] and [Julien Tournay]
 * 2013-12-05: [runState for a scalaz-stream Process](http://etorreborre.blogspot.com.br/2013/12/runstate-for-scalaz-stream-process.html), [runState 0 - combinators 1](http://etorreborre.blogspot.com.br/2013/12/runstate-0-combinators-1.html), and [The revenge of the chunks] (http://etorreborre.blogspot.com.br/2013/12/the-revenge-of-chunks.html) blog posts by [Eric Torreborre]
+* 2013-12-04: [When Code Reacts to Data](http://www.infoq.com/presentations/io-code-data), a talk describing the abstractions in scalaz-stream by [Jessica Kerr]
 * 2013-10-25: [Stream Processing avec Scalaz-Stream](http://www.infoq.com/fr/presentations/scalaz-stream) talk by [Yorick Laupa]
 * 2013-09-18: [A brief introduction to scalaz-stream](http://www.slideshare.net/FrankThomas5/main-26333362) slides by [Frank S. Thomas]
 * 2013-09-11: [Actors are overly nondeterminstic](http://pchiusano.blogspot.com/2013/09/actors-are-overly-nondeterminstic.html) blog post by [Paul Chiusano]
@@ -17,3 +18,4 @@
 [Pascal Voitot]: https://github.com/mandubian
 [Paul Chiusano]: https://github.com/pchiusano
 [Yorick Laupa]: https://github.com/yoeight
+[Jessica Kerr]: https://github.com/jessitron
