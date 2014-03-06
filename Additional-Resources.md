@@ -1,3 +1,4 @@
+* 2014-03-06: [Streaming with previous and next](http://etorreborre.blogspot.com/2014/03/streaming-with-previous-and-next.html) blog post by [Eric Torreborre]
 * 2014-03-01: [An introduction to scalaz-stream](http://nescala.org/#talk-39) ([Slides](http://pchiusano.github.io/talks/scalaz-stream-nescala-2014/scalaz-stream-nescala-2014.html#/an-introduction-to-scalaz-stream)) talk by [Paul Chiusano]
 * 2014-02-25: [Agents - a purely functional alternative to Actors](http://www.chrisstucchio.com/blog/2014/agents.html) blog post by [Chris Stucchio]
 * 2014-02-13: [ZPark-Ztream: Driving Spark Distributed Stream With Scalaz-Stream](http://mandubian.com/2014/02/13/zpark/) blog post by [Pascal Voitot]
@@ -14,8 +15,8 @@
 [Chris Stucchio]: https://github.com/stucchio
 [Eric Torreborre]: https://github.com/etorreborre
 [Frank S. Thomas]: https://github.com/fthomas
+[Jessica Kerr]: https://github.com/jessitron
 [Julien Tournay]: https://github.com/jto
 [Pascal Voitot]: https://github.com/mandubian
 [Paul Chiusano]: https://github.com/pchiusano
 [Yorick Laupa]: https://github.com/yoeight
-[Jessica Kerr]: https://github.com/jessitron
