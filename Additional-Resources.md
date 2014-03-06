@@ -1,4 +1,4 @@
-* 2014-03-01: [An introduction to scalaz-stream](http://nescala.org/#talk-39) talk by [Paul Chiusano]
+* 2014-03-01: [An introduction to scalaz-stream](http://nescala.org/#talk-39) ([Slides](http://pchiusano.github.io/talks/scalaz-stream-nescala-2014/scalaz-stream-nescala-2014.html#/an-introduction-to-scalaz-stream)) talk by [Paul Chiusano]
 * 2014-02-25: [Agents - a purely functional alternative to Actors](http://www.chrisstucchio.com/blog/2014/agents.html) blog post by [Chris Stucchio]
 * 2014-02-13: [ZPark-Ztream: Driving Spark Distributed Stream With Scalaz-Stream](http://mandubian.com/2014/02/13/zpark/) blog post by [Pascal Voitot]
 * 2014-01-17: [Scalaz-Stream is the new kid on the block...](http://www.ustream.tv/recorded/42802705) talk by [Pascal Voitot] and [Julien Tournay]
