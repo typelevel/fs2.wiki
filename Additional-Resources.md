@@ -1,3 +1,7 @@
+* 2014-03-17: [ZPark-Ztream II: Fancy Spark Streamed Machine-Learning & New Scalaz-Stream NIO API](http://mandubian.com/2014/03/08/zpark-ml-nio-1/) blog post by [Pascal Voitot]
+    - [Part 1/3](http://mandubian.com/2014/03/08/zpark-ml-nio-1/) From Scalaz-Stream Process to Spark DStream
+    - [Part 2/3](http://mandubian.com/2014/03/09/zpark-ml-nio-2/) A glance at new Scalaz-Stream NIO (client/server) and plug it on Spark DStream
+    - [Part 3/3](http://mandubian.com/2014/03/10/zpark-ml-nio-3/) Fancy Spark Machine Learning with NIO client/server & DStream
 * 2014-03-06: [Streaming with previous and next](http://etorreborre.blogspot.com/2014/03/streaming-with-previous-and-next.html) blog post by [Eric Torreborre]
 * 2014-03-01: [An introduction to scalaz-stream](http://nescala.org/#talk-39) ([Slides](http://pchiusano.github.io/talks/scalaz-stream-nescala-2014/scalaz-stream-nescala-2014.html#/an-introduction-to-scalaz-stream)) talk by [Paul Chiusano]
 * 2014-02-25: [Agents - a purely functional alternative to Actors](http://www.chrisstucchio.com/blog/2014/agents.html) blog post by [Chris Stucchio]
