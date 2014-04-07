@@ -1,3 +1,4 @@
+* 2014-04-01: [Scalaz-Stream: Feed `Process` through the given effectful `Channel` concurrently](http://eugenezhulenev.com/blog/2014/04/01/scalaz-stream-concurrent-process/) blog post by [Eugene Zhulenev]
 * 2014-03-17: [ZPark-Ztream II: Fancy Spark Streamed Machine-Learning & New Scalaz-Stream NIO API](http://mandubian.com/2014/03/08/zpark-ml-nio-1/) blog post by [Pascal Voitot]
     - [Part 1/3](http://mandubian.com/2014/03/08/zpark-ml-nio-1/) From Scalaz-Stream Process to Spark DStream
     - [Part 2/3](http://mandubian.com/2014/03/09/zpark-ml-nio-2/) A glance at new Scalaz-Stream NIO (client/server) and plug it on Spark DStream
@@ -18,6 +19,7 @@
 
 [Chris Stucchio]: https://github.com/stucchio
 [Eric Torreborre]: https://github.com/etorreborre
+[Eugene Zhulenev]: https://github.com/ezhulenev
 [Frank S. Thomas]: https://github.com/fthomas
 [Jessica Kerr]: https://github.com/jessitron
 [Julien Tournay]: https://github.com/jto
