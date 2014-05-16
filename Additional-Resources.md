@@ -1,5 +1,6 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to scalaz-stream. You are encouraged to add your own or missing content this list!
 
+* 2014-05-08: [The Art of Incremental Stream Processing](https://speakerdeck.com/markhibberd/the-art-of-incremental-stream-processing) slides by [Mark Hibberd]
 * 2014-04-09: [scalaz streams and how to think about streams](http://appddeevvmeanderings.blogspot.com/2014/04/scalaz-streams-and-how-to-think-about.html) blog post by [Devon Miller]
 * 2014-04-01: [Scalaz-Stream: Feed `Process` through the given effectful `Channel` concurrently](http://eugenezhulenev.com/blog/2014/04/01/scalaz-stream-concurrent-process/) blog post by [Eugene Zhulenev]
 * 2014-03-17: [ZPark-Ztream II: Fancy Spark Streamed Machine-Learning & New Scalaz-Stream NIO API](http://mandubian.com/2014/03/08/zpark-ml-nio-1/) blog post by [Pascal Voitot]
@@ -27,6 +28,7 @@ This page lists blog posts, talks, or slides or any other material about or that
 [Frank S. Thomas]: https://github.com/fthomas
 [Jessica Kerr]: https://github.com/jessitron
 [Julien Tournay]: https://github.com/jto
+[Mark Hibberd]: https://github.com/markhibberd
 [Pascal Voitot]: https://github.com/mandubian
 [Paul Chiusano]: https://github.com/pchiusano
 [Yorick Laupa]: https://github.com/yoeight
