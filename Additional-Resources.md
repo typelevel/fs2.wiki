@@ -1,5 +1,6 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to scalaz-stream. You are encouraged to add your own or missing content this list!
 
+* 2014-05-11: [Epic success \/ failure, refactoring to *real* FP](http://www.slideshare.net/etorreborre/epic-success-failure-refactoring-to-real-fp) slides by [Eric Torreborre]
 * 2014-05-08: [The Art of Incremental Stream Processing](https://speakerdeck.com/markhibberd/the-art-of-incremental-stream-processing) slides by [Mark Hibberd]
 * 2014-04-09: [scalaz streams and how to think about streams](http://appddeevvmeanderings.blogspot.com/2014/04/scalaz-streams-and-how-to-think-about.html) blog post by [Devon Miller]
 * 2014-04-01: [Scalaz-Stream: Feed `Process` through the given effectful `Channel` concurrently](http://eugenezhulenev.com/blog/2014/04/01/scalaz-stream-concurrent-process/) blog post by [Eugene Zhulenev]
