@@ -60,7 +60,7 @@ then following termination behaviour apply:
 - `output` terminates early (i.e. `take(3)`), then `L` and `R` are killed and `wye` is killed as well. 
 
 
-# Process.topic
+# async.topic
 
 Given following code: 
 
