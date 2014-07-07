@@ -2,6 +2,10 @@ Various combinators in scalaz-stream allows for merging processes. Process may t
 
 This document describes how the reasons are propagated in different combinators in scalaz-stream. 
 
+Note that there are special exceptions used to control Process flow : 
+
+- `End` indicates the process terminated normally or End of input
+- `Kill` indicates the process has ben `killed` by some merging combinator (i.e. pipe, tee, wye, njoin) and will just perform it's cleanup. `Kill` has same semantics as arbitrary Exception, except it is converted to normal termination by `Process.runXX`. 
 
 # Process.pipe
 
