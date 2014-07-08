@@ -4,8 +4,10 @@ This document describes how the reasons are propagated in different combinators 
 
 Note that there are special exceptions used to control Process flow : 
 
-- `End` indicates the process terminated normally or End of input
-- `Kill` indicates the process has ben `killed` by some merging combinator (i.e. pipe, tee, wye, njoin) and will just perform it's cleanup. `Kill` has same semantics as arbitrary `Exception`, except it is converted to normal termination by `Process.runXX`. 
+- `Continue` indicates the process terminated normally, and if possible other values may be emitted
+- `End` indicates the last `F` request in await signalled End Of Input and process need `append` other values
+  with `Process.append` or will terminate. 
+- `Kill` indicates the process has ben `killed` by some merging combinator (i.e. pipe, tee, wye, njoin) and will just perform it's cleanup. `Kill` has same semantics as arbitrary `Exception` and resulting process will terminate with `Kill`.  
 
 # Process.pipe
 
@@ -38,11 +40,23 @@ val output: Process[Task,O] = processL.tee(processR)(tee)
 
 then following termination behaviour apply:
 
-- `processL` terminated normally, `tee` is converted to read only on `R`, awaiting termination of `R` if `tee` can read from `R`. If tee expected to read from `L` then tee is disconnected, `R` is killed and any remaining output from `tee` is emitted and `output` terminates normally. The same behaviour applies when `L` and `R` are exchanged. 
-- `processL` terminated normally, `tee` is converted to read only on `R` but terminates with **rsn**, `R` is killed with `kill`, remaining output from `tee` is emitted and `output` terminates with **rsn**
-- `processL` terminates with Exception, `tee` is disconnected (and terminates normally or with Exception), `R` is killed, remaining output from `tee` is emitted and `output` terminates with Exception.
-- `tee` terminates early with some reason **rsn**, `L` and `R` are killed by `kill` and `output` terminates with **rsn**
-- `output` terminates early (i.e. `take(3)`), then `L` and `R` are killed and `tee` is killed as well. 
+- if `processL` terminated normally(either via `Continue` or `End`) then:
+  - `tee` is converted to read only on `R`, awaiting termination of `R` if `tee` can read from `R`. 
+  - if `tee` expected to read from `L` then tee is disconnected, `R` is killed and any remaining output from `tee` is emitted and `output` terminates normally.
+  - if `tee` terminated with **rsn** `R` is killed with `Kill`, remaining output from `tee` is collected and `output` terminates with **rsn**
+  - The same behaviour applies when `L` and `R` are swapped. 
+
+
+- if `processL` terminates with **rsn**, then:
+  - `tee` is disconnected (all ready output values are collected)
+  - if `tee` terminates normally, `R` is killed, remaining output from `tee` is emitted and `output` terminates with **rsn**.
+  - if `tee` terminates with *rsnT* then `R` is killed, reminaing output from `tee` is emitted and `output` terminates with `CausedBy(rsnT,rsn)` reason.
+  - if `tee` terminates normally, `R` is killed, and if `R` produces **rsnR** as its exception, then `output` terminates with `CausedBy(rsnR,rsn)` reason
+  - The same behaviour applies when `L` and `R` are swapped. 
+
+- if `tee` terminates early with some reason **rsn**, `L` and `R` are killed by `kill` and `output` terminates with **rsn**. 
+
+- if `output` terminates early (i.e. `take(3)`), then `L` and `R` are killed and `tee` is killed as well, with output terminating normally. 
 
 
 # Process.wye
