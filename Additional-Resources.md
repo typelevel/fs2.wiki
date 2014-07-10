@@ -1,5 +1,6 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to scalaz-stream. You are encouraged to add your own or missing content this list!
 
+* 2014-07-09: [Smooth Sailing with Scalaz Streams](http://sshek.bitbucket.org/Scalaz-Streams-ScalaSyd-July-2014.pdf) slides by [Sidney Shek]
 * 2014-05-11: [Topic from scalaz-stream](http://blog.restphone.com/2014/05/topic-from-scalaz-stream.html) blog post by [James Moore]
 * 2014-05-11: [Epic success \/ failure, refactoring to *real* FP](http://www.slideshare.net/etorreborre/epic-success-failure-refactoring-to-real-fp) slides by [Eric Torreborre]
 * 2014-05-08: [The Art of Incremental Stream Processing](https://speakerdeck.com/markhibberd/the-art-of-incremental-stream-processing) slides by [Mark Hibberd]
@@ -28,10 +29,11 @@ This page lists blog posts, talks, or slides or any other material about or that
 [Eric Torreborre]: https://github.com/etorreborre
 [Eugene Zhulenev]: https://github.com/ezhulenev
 [Frank S. Thomas]: https://github.com/fthomas
+[James Moore]: https://github.com/banshee
 [Jessica Kerr]: https://github.com/jessitron
 [Julien Tournay]: https://github.com/jto
 [Mark Hibberd]: https://github.com/markhibberd
 [Pascal Voitot]: https://github.com/mandubian
 [Paul Chiusano]: https://github.com/pchiusano
+[Sidney Shek]: https://github.com/sidneyshek
 [Yorick Laupa]: https://github.com/yoeight
-[James Moore]: https://github.com/banshee
