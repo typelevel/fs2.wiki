@@ -2,30 +2,60 @@ Various combinators in scalaz-stream allows for merging processes. Process may t
 
 This document describes how the reasons are propagated in different combinators in scalaz-stream. 
 
-Note that there are special exceptions used to control Process flow : 
+Note that there is special algebra used to control Process flow (`scalaz.stream.Cause`): 
 
-- `Continue` indicates the process terminated normally, and if possible other values may be emitted
-- `End` indicates the last `F` request in await signalled End Of Input and process need `append` other values
-  with `Process.append` or will terminate. 
-- `Kill` indicates the process has ben `killed` by some merging combinator (i.e. pipe, tee, wye, njoin) and will just perform it's cleanup. `Kill` has same semantics as arbitrary `Exception` and resulting process will terminate with `Kill`.  
+- `End` indicates the process terminated normally, and if possible other values may be emitted 
+- `Kill` indicates the process has ben `killed` by some merging combinator (i.e. pipe, tee, wye, njoin) or forcefully by user and will just perform it's cleanup.  After performing its cleanup actions the process terminates normally. Use `Process.onKill` to detect that process has been killed.
+- `Error` indicates that process evaluation was interrupted by `java.lang.Throwable`. The error contains reference to this exception. If Error is not handled (i.e. `Process.onFailure`) the Process will terminate with exception that caused the `error`.
 
 # Process.pipe
 
 Given following code: 
 
 ```scala
-val process: Process[Task,I] = ???
-val transducer: Process1[I,O] = ???
-val piped: Process[Task,O] = process.pipe(transducer)
+val source: Process[Task,I] = ???
+val p1: Process1[I,O] = ???
+val process: Process[Task,O] = source.pipe(p1)
 ```
 
 then following termination behaviour apply:
 
-- `process` terminated normally, `transducer` is disconnected, remaining output from `transducer` is emitted and `piped` terminates normally 
-- `process` terminated normally, `transducer` is disconnected but terminates with **rsn**, remaining output from transducer is emitted and `piped` terminates with **rsn**
-- `process` terminated with Exception, `transducer` is disconnected (and terminates normally or with Exception), remaining output from transducer is emitted and `piped` terminates with Exception
-- `transducer` terminates early with some reason **rsn**, `process` is killed by `kill` and `piped` terminates with **rsn**
-- `piped` terminates early (i.e. `take(3)`) process is killed and  `transducer` is killed.  
+- `source` terminate normally : 
+  - p1 is disconnected with `Kill` cause giving chance for any cleanup to be run. 
+  - `Kill` cause is handled by `pipe` 
+  - `process` will terminate normally.
+
+- `source` is killed by `Kill` 
+  - p1 is disconnected with `Kill` 
+  - `Kill` is propagated to rest of `process` by pipe to run any cleanups
+  - `process` will terminate normally
+
+- `source` terminate due `Error`
+  - p1 is disconnected with `Error`
+  - in case the `p1` terminates with `Error` that is different from the `source` Error, the pipe combines these two errors with `CausedBy` exception to form new `Error`
+  - `Error` is propagated by pipe to `process`
+  - `process` will terminate with `Error`
+
+- `p1` terminate normally 
+  - `source` is killed by `Kill`
+  - `process` will terminate normally
+
+- `p1` terminate with `Kill`
+  - `source` is killed by `Kill`
+  - pipe propagate `Kill` to process giving chance for any cleanup
+  - `process` will terminate normally
+
+- `p1` terminate with `Error`
+  - `source` is killed by `Kill`
+  - pipe propagate `Error` to process giving chance for any cleanup
+  - `process` will terminate with `Error`
+
+- `process` is killed by `Kill` 
+  - `p1` is disconnected with `Kill`
+
+- `process` terminate with `Error`
+  - `p1` is disconnected with `Error`
+
  
 # Process.tee
 
