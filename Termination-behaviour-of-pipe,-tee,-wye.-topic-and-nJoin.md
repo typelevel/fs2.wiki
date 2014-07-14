@@ -62,31 +62,55 @@ then following termination behaviour apply:
 Given following code: 
 
 ```scala
-val processL: Process[Task,L] = ???
-val processR: Process[Task,R] = ???
+val sourceL: Process[Task,L] = ???
+val sourceR: Process[Task,R] = ???
 val tee: Tee[L,R,O] = ???
-val output: Process[Task,O] = processL.tee(processR)(tee)
+val process: Process[Task,O] = processL.tee(processR)(tee)
 ```
 
 then following termination behaviour apply:
 
-- if `processL` terminated normally(either via `Continue` or `End`) then:
-  - `tee` is converted to read only on `R`, awaiting termination of `R` if `tee` can read from `R`. 
-  - if `tee` expected to read from `L` then tee is disconnected, `R` is killed and any remaining output from `tee` is emitted and `output` terminates normally.
-  - if `tee` terminated with **rsn** `R` is killed with `Kill`, remaining output from `tee` is collected and `output` terminates with **rsn**
-  - The same behaviour applies when `L` and `R` are swapped. 
+- `sourceL` terminate normally (analogous behaviour will be when sourceR terminate normally)
+  - if `tee` awaits on Left side tee is disconnected by `Kill` from the left side giving chance for any cleanup and awaits on `Right` side
+  - if `tee` awaits on Right side, the process continues up to time when `sourceR` terminate then: 
+    - if `sourceR` terminate normally, tee is killed with `Kill` and process terminate normally
+    - if `sourceR` terminate with `Kill` then `tee` is disconnected with Kill and `process` is killed with `Kill` as well
+    - if `sourceR` terminate with `Error` then `tee` is disconnected with `Error`  and process terminate with `Error`
+
+- `sourceL` is killed by `Kill`
+  - `tee` is disconnected by `Kill`, `sourceR` is killed by `Kill`, process is killed by `Kill`
+  - `process` is killed by `Kill` and terminates normally
+
+- `sourceL` fails with `Error`
+  - `tee` is disconnected with `Error`, `sourceR` is killed by `Kill`
+  - `process` terminates with `Error`
+
+    
+
+- `tee` terminate normally
+   - `sourceL` and `sourceR` is killed by `Kill`
+   - process terminate normally
+
+- `tee` terminate with `Kill`
+   - `sourceL` and `sourceR` is killed by `Kill`
+   - process terminates normally
+
+- `tee` terminate with `Error`
+   - `sourceL` and `sourceR` is killed by `Kill`
+   - `process` terminate with `Error`   
+ 
+
+- `process` is killed by `Kill`
+   - `tee` is disconnected with `Kill`
+   - `sourceL` and `sourceR` is killed by `Kill`
+   - process terminate normally
+
+- `process` fail with `Error` 
+   - `tee` is disconnected with `Error`
+   - `sourceL` and `sourceR` is killed by `Kill`
+   - process terminate with `Error`
 
 
-- if `processL` terminates with **rsn**, then:
-  - `tee` is disconnected (all ready output values are collected)
-  - if `tee` terminates normally, `R` is killed, remaining output from `tee` is emitted and `output` terminates with **rsn**.
-  - if `tee` terminates with *rsnT* then `R` is killed, reminaing output from `tee` is emitted and `output` terminates with `CausedBy(rsnT,rsn)` reason.
-  - if `tee` terminates normally, `R` is killed, and if `R` produces **rsnR** as its exception, then `output` terminates with `CausedBy(rsnR,rsn)` reason
-  - The same behaviour applies when `L` and `R` are swapped. 
-
-- if `tee` terminates early with some reason **rsn**, `L` and `R` are killed by `kill` and `output` terminates with **rsn**. 
-
-- if `output` terminates early (i.e. `take(3)`), then `L` and `R` are killed and `tee` is killed as well, with output terminating normally. 
 
 
 # Process.wye
