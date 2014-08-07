@@ -1,5 +1,6 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to scalaz-stream. You are encouraged to add your own or missing content this list!
 
+* 2014-08-04: [Replayable ‘transactions’ with event sourcing on DynamoDB](http://blogs.atlassian.com/2014/08/replayable-transactions-event-sourcing-dynamodb/) blog post by [Sidney Shek]
 * 2014-07-09: [Smooth Sailing with Scalaz Streams](http://sshek.bitbucket.org/Scalaz-Streams-ScalaSyd-July-2014.pdf) slides by [Sidney Shek]
 * 2014-05-11: [Topic from scalaz-stream](http://blog.restphone.com/2014/05/topic-from-scalaz-stream.html) blog post by [James Moore]
 * 2014-05-11: [Epic success \/ failure, refactoring to *real* FP](http://www.slideshare.net/etorreborre/epic-success-failure-refactoring-to-real-fp) slides by [Eric Torreborre]
