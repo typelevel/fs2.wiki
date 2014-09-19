@@ -1,7 +1,7 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to scalaz-stream. You are encouraged to add your own or missing content this list!
 
-* 2014-09-15: [Scalaz Stream - a Functional Reactive Programming Tutorial](http://www.chrisstucchio.com/blog/2014/scalaz_streaming_tutorial.html)
-* 2014-09-10: [scalaz-stream: Reactive in Reverse](https://dl.dropboxusercontent.com/u/1679797/NYT/Reactive%20in%20Reverse.pdf) slides by [Daniel Spiewak]
+* 2014-09-15: [Scalaz Stream - a Functional Reactive Programming Tutorial](http://www.chrisstucchio.com/blog/2014/scalaz_streaming_tutorial.html) by [Chris Stucchio]
+* 2014-09-10: [scalaz-stream: Reactive in Reverse](https://www.youtube.com/watch?v=nCxBEUyIBt0) ([slides](https://dl.dropboxusercontent.com/u/1679797/NYT/Reactive%20in%20Reverse.pdf)) talk by [Daniel Spiewak]
 * 2014-08-04: [Replayable ‘transactions’ with event sourcing on DynamoDB](http://blogs.atlassian.com/2014/08/replayable-transactions-event-sourcing-dynamodb/) blog post by [Sidney Shek]
 * 2014-07-09: [Smooth Sailing with Scalaz Streams](http://sshek.bitbucket.org/Scalaz-Streams-ScalaSyd-July-2014.pdf) slides by [Sidney Shek]
 * 2014-05-11: [Topic from scalaz-stream](http://blog.restphone.com/2014/05/topic-from-scalaz-stream.html) blog post by [James Moore]
