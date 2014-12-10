@@ -1,5 +1,6 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to scalaz-stream. You are encouraged to add your own or missing content this list!
 
+* 2014-12-10: [Connecting akka actors to scalaz-streams](http://stew.vireo.org/posts/scalaz-streams-and-actors/) blog post by [Mike (stew) O'Connor]
 * 2014-09-15: [Scalaz Stream - a Functional Reactive Programming Tutorial](http://www.chrisstucchio.com/blog/2014/scalaz_streaming_tutorial.html) by [Chris Stucchio]
 * 2014-09-10: [scalaz-stream: Reactive in Reverse](https://www.youtube.com/watch?v=nCxBEUyIBt0) ([slides](https://dl.dropboxusercontent.com/u/1679797/NYT/Reactive%20in%20Reverse.pdf)) talk by [Daniel Spiewak]
 * 2014-08-04: [Replayable ‘transactions’ with event sourcing on DynamoDB](http://blogs.atlassian.com/2014/08/replayable-transactions-event-sourcing-dynamodb/) blog post by [Sidney Shek]
@@ -37,6 +38,7 @@ This page lists blog posts, talks, or slides or any other material about or that
 [Jessica Kerr]: https://github.com/jessitron
 [Julien Tournay]: https://github.com/jto
 [Mark Hibberd]: https://github.com/markhibberd
+[Mike (stew) O'Connor]: https://github.com/stew
 [Pascal Voitot]: https://github.com/mandubian
 [Paul Chiusano]: https://github.com/pchiusano
 [Sidney Shek]: https://github.com/sidneyshek
