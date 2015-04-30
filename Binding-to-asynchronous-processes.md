@@ -5,7 +5,8 @@ That said, if you have some existing logic that you need to bind to that's alrea
 ```Scala
 import scalaz.stream.async
 
-val (q, src) = async.queue[Int]
+val q = async.unboundedQueue[Int]
+val src = q.dequeue
 
 // Thread 1
 q.enqueue(1) // ordinary side-effecting calls
@@ -18,7 +19,7 @@ src: Process[Task,Int]
 src.take(10).to(snk).run
 ```
 
-So, `async.queue` returns a mutable `Queue`, which can be populated by the producer, and on the other side, the consumer gets back an ordinary stream. It would be preferable (but not always possible) to just modify Thread 1 to just create the stream directly, rather than having the side effects of dumping to a mutable queue. 
+So, `async.unboundedQueue` returns a mutable `Queue`, which can be populated by the producer, and on the other side, the consumer gets back an ordinary stream. It would be preferable (but not always possible) to just modify Thread 1 to just create the stream directly, rather than having the side effects of dumping to a mutable queue. 
 
 Similarly, there's also `scalaz.stream.async.signal`, which represents a (possibly) continuously updated value of some type. From a signal, you can obtain the discrete stream of when it changes, or the continous current value:
 
