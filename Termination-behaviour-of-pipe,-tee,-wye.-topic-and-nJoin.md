@@ -65,7 +65,7 @@ Given following code:
 val sourceL: Process[Task,L] = ???
 val sourceR: Process[Task,R] = ???
 val tee: Tee[L,R,O] = ???
-val process: Process[Task,O] = processL.tee(processR)(tee)
+val process: Process[Task,O] = sourceL.tee(sourceR)(tee)
 ```
 
 then following termination behaviour apply:
