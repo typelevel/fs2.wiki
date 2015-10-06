@@ -7,6 +7,6 @@ Rough draft:
 - `+publish-local`  (read carefully!)
 - `+publish-signed`
     + You will need `~/.sbt/0.13/sonatype.sbt` to contain a `Credentials` entry for your sonatype login (the one you use for JIRA)
-- `+sonatypeReleaseAll`
+- `sonatypeReleaseAll`
     + If you get errors here, ASK FOR HELP IMMEDIATELY!
 - note that this must be run in same sbt session, namelly the version change, publish-signed and sonatypeReleaseAll steps
