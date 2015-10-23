@@ -2,6 +2,7 @@ There are a lot of functions that still need upgrading in the `topic/redesign` b
 
 If you're working on any of these, keep an eye out for any notifications mentioning you in the chat room.
 
+* `process1.collect, collectFirst` @kaiserpelagic working on this, as of 2015-10-23
 * `process1.drop, takeWhile, dropWhile` @ShengC working on this, as of 2015-10-23
 * `process1.delete` @fthomas working on this, as of 2015-10-22
 
