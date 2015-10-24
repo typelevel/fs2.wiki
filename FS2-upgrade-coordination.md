@@ -4,6 +4,5 @@ If you're working on any of these, keep an eye out for any notifications mention
 
 * `process1.collect, collectFirst` @kaiserpelagic working on this, as of 2015-10-23
 * `process1.drop, takeWhile, dropWhile` @ShengC working on this, as of 2015-10-23
-* `process1.delete` @fthomas working on this, as of 2015-10-22
 
 Other notes: PRs should be merged into the `topic/redesign` branch. Committers can use a sub-branch or their own fork. I will also start using the PR process myself rather than pushing directly. -Paul
