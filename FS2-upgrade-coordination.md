@@ -3,7 +3,7 @@ There are a lot of functions that still need upgrading in the `topic/redesign` b
 If you're working on any of these, keep an eye out for any notifications mentioning you in the chat room.
 
 * `process1.collect, collectFirst` @kaiserpelagic working on this, as of 2015-10-23
-* `process1.drop, takeWhile, dropWhile` @ShengC working on this, as of 2015-10-23
+* `process1.drop, takeWhile, dropWhile, zipWithIndex, grouped` @ShengC working on this, as of 2015-10-23
 * `process1.find` @fiadliel working on this, as of 2015-10-24
 * `process1.scan, process1.scan1, process1.fold, process1.fold1, process1.reduce` @fiadliel working on this, as of 2015-10-26
 
