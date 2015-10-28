@@ -2,7 +2,7 @@ There are a lot of functions that still need upgrading in the `topic/redesign` b
 
 If you're working on any of these, keep an eye out for any notifications mentioning you in the chat room.
 
-* `process1.collect` @kaiserpelagic working on this, as of 2015-10-23
+* `process1.forall, exists` @kaiserpelagic working on this, as of 2015-10-27
 * `process1.drop, takeWhile, dropWhile, zipWithIndex, grouped` @ShengC working on this, as of 2015-10-23
 * `process1.find` @fiadliel working on this, as of 2015-10-24
 
