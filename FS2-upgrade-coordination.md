@@ -4,6 +4,5 @@ If you're working on any of these, keep an eye out for any notifications mention
 
 * `process1.forall, exists` @kaiserpelagic working on this, as of 2015-10-27
 * `process1.drop, takeWhile, dropWhile, zipWithIndex, grouped` @ShengC working on this, as of 2015-10-23
-* `process1.find` @fiadliel working on this, as of 2015-10-24
 
 Other notes: PRs should be merged into the `topic/redesign` branch. Committers can use a sub-branch or their own fork. I will also start using the PR process myself rather than pushing directly. -Paul
