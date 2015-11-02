@@ -1,6 +1,6 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to scalaz-stream. You are encouraged to add your own or missing content this list!
 
-* 2015-10-31: [My Scalaz-Stream User](https://aappddeevv.gitbooks.io/test_private_book/content/) by [Devon Miller]
+* 2015-10-31: [My Scalaz-Stream User Notes](https://aappddeevv.gitbooks.io/test_private_book/content/) by [Devon Miller]
 * 2015-10-31: [Introduction to scalaz-stream (in Russian)](http://www.youtube.com/watch?v=eQbYwbG7I7o) ([slides](https://slides.com/glebkanterov/scalaz-stream)) talk by @kanterov
 * 2015-05-29: [Comparing akka-stream and scalaz-stream with code examples](https://softwaremill.com/comparing-akka-stream-scalaz-stream/) blog post by [Adam Warski]
 * 2015-03-22: [Introduction to scalaz-stream]
