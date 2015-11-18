@@ -7,5 +7,6 @@
 * [remotely](https://github.com/oncue/remotely): A purely functional network operations library
 * [netty](https://github.com/RichRelevance/scalaz-netty): A minimalist wrapper for Netty in terms of scalaz-stream
 * [Funnel](http://oncue.github.io/funnel/): A distributed monitoring system based on a lightweight streaming protocol.
+* [usagi](https://github.com/xuwei-k/usagi) RabbitMQ client
  
 Feel free to edit the page to add a project you'd like to include in this list.
