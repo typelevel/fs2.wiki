@@ -6,5 +6,6 @@
 * [specs2](https://github.com/etorreborre/specs2): Software specifications for Scala
 * [remotely](https://github.com/oncue/remotely): A purely functional network operations library
 * [netty](https://github.com/RichRelevance/scalaz-netty): A minimalist wrapper for Netty in terms of scalaz-stream
-
+* [funnel](http://oncue.github.io/funnel/): A distributed monitoring system based on a lightweight streaming protocol.
+ 
 Feel free to edit the page to add a project you'd like to include in this list.
