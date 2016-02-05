@@ -1,5 +1,6 @@
 Rough draft:
 
+- `git tag -a release/0.8a -m 'Tagging for release 0.8a'` (or whatever the release name/number)
 - `find . -name target -type d -prune -exec rm -rf {} \;`   (for paranoia reasons)
 - `sbt`
 - `+test`
