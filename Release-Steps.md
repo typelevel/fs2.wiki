@@ -4,7 +4,7 @@ Before starting:
 
 * Follow these instructions to add `sbt-pgp` as a global plugin: http://www.scala-sbt.org/sbt-pgp/ If you don't already have a public/secret PGP keypair, follow these instructions to generate one: http://www.scala-sbt.org/sbt-pgp/usage.html By default, your keyfiles will be generated in `~/.sbt/gpg/`.
 * Go to http://pgp.mit.edu and upload your public key
-* Make sure your Sonatype credentials are stored in `~/.sbt/0.13/sonatype.sbt`, which should look something like:
+* Make sure your Sonatype credentials (the login you'd use at oss.sonatype.org) are stored in `~/.sbt/0.13/sonatype.sbt`, which should look something like:
 
 ```Scala
 credentials += Credentials("Sonatype Nexus Repository Manager", "oss.sonatype.org",
