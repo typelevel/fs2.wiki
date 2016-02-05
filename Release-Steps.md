@@ -11,7 +11,7 @@ credentials += Credentials("Sonatype Nexus Repository Manager", "oss.sonatype.or
                            "<your-username>", "<your-password>")
 ```
 
-* If you don't have sonatype credentials, I've forgotten how one obtains a login... anyone know?
+* If you don't have sonatype credentials, create a JIRA ticket with sonatype as stated in the following [guide](http://central.sonatype.org/pages/ossrh-guide.html).
 
 Now do:
 
