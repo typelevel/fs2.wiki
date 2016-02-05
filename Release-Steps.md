@@ -6,8 +6,10 @@ Before starting:
 * Go to http://pgp.mit.edu and upload your public key
 * Make sure your Sonatype credentials are stored in `~/.sbt/0.13/sonatype.sbt`, which should look something like:
 
-    credentials += Credentials("Sonatype Nexus Repository Manager", "oss.sonatype.org",
-                               "<your-username>", "<your-password>")
+```Scala
+credentials += Credentials("Sonatype Nexus Repository Manager", "oss.sonatype.org",
+                           "<your-username>", "<your-password>")
+```
 
 * If you don't have sonatype credentials, I've forgotten how one obtains a login... anyone know?
 
