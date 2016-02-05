@@ -1,4 +1,17 @@
-Rough draft:
+If these instructions are wrong or incomplete, please make edits.
+
+Before starting:
+
+* Follow these instructions to add `sbt-pgp` as a global plugin: http://www.scala-sbt.org/sbt-pgp/ If you don't already have a public/secret PGP keypair, follow these instructions to generate one: http://www.scala-sbt.org/sbt-pgp/usage.html By default, your keyfiles will be generated in `~/.sbt/gpg/`.
+* Go to http://pgp.mit.edu and upload your public key
+* Make sure your Sonatype credentials are stored in `~/.sbt/0.13/sonatype.sbt`, which should look something like:
+
+    credentials += Credentials("Sonatype Nexus Repository Manager", "oss.sonatype.org",
+                               "<your-username>", "<your-password>")
+
+* If you don't have sonatype credentials, I've forgotten how one obtains a login... anyone know?
+
+Now do:
 
 - `git tag -a release/0.8a -m 'Tagging for release 0.8a'` (or whatever the release name/number)
 - `find . -name target -type d -prune -exec rm -rf {} \;`   (for paranoia reasons)
