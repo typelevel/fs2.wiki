@@ -1,5 +1,6 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to scalaz-stream. You are encouraged to add your own or missing content this list!
 
+* 2016-05-20: [Intro to Functional Streams for Scala (FS2)](https://www.youtube.com/watch?v=cahvyadYfX8) by [Michael Pilquist]
 * 2016-03-04: [Scalaz-Stream Masterclass](https://www.youtube.com/watch?v=o3Siln85TJ4) talk by [Rúnar Bjarnason]
 * 2015-10-31: [My Scalaz-Stream User Notes](https://aappddeevv.gitbooks.io/test_private_book/content/) by [Devon Miller]
 * 2015-10-31: [Introduction to scalaz-stream (in Russian)](http://www.youtube.com/watch?v=eQbYwbG7I7o) ([slides](https://slides.com/glebkanterov/scalaz-stream)) talk by @kanterov
