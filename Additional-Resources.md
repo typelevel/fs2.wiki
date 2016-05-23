@@ -53,3 +53,4 @@ This page lists blog posts, talks, or slides or any other material about or that
 [Yorick Laupa]: https://github.com/yoeight
 [Adam Warski]: https://github.com/adamw
 [Rúnar Bjarnason]: https://github.com/runarorama
+[Michael Pilquist]: https://github.com/mpilquist
