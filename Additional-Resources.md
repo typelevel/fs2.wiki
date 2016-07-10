@@ -1,5 +1,5 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to scalaz-stream. You are encouraged to add your own or missing content this list!
-
+* 2016-06-15: [Intro to Functional Streams for Scala (FS2) - Part 3: Concurrency](https://www.youtube.com/watch?v=8YxcB6PIUDg) by [Michael Pilquist]
 * 2016-05-27: [Intro to Functional Streams for Scala (FS2) - Part 2: Chunks & Pipes](https://www.youtube.com/watch?v=HM0mOu5o2uA) by [Michael Pilquist]
 * 2016-05-20: [Intro to Functional Streams for Scala (FS2) - Part 1](https://www.youtube.com/watch?v=cahvyadYfX8) by [Michael Pilquist]
 * 2016-03-04: [Scalaz-Stream Masterclass](https://www.youtube.com/watch?v=o3Siln85TJ4) talk by [Rúnar Bjarnason]
