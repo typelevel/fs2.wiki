@@ -1,1 +1,1 @@
-Welcome to the scalaz-stream wiki!
+Welcome to the fs2 wiki!
