@@ -7,8 +7,7 @@ This page lists blog posts, talks, or slides or any other material about or that
 * 2015-10-31: [My Scalaz-Stream User Notes](https://aappddeevv.gitbooks.io/test_private_book/content/) by [Devon Miller]
 * 2015-10-31: [Introduction to scalaz-stream (in Russian)](http://www.youtube.com/watch?v=eQbYwbG7I7o) ([slides](https://slides.com/glebkanterov/scalaz-stream)) talk by @kanterov
 * 2015-05-29: [Comparing akka-stream and scalaz-stream with code examples](https://softwaremill.com/comparing-akka-stream-scalaz-stream/) blog post by [Adam Warski]
-* 2015-03-22: [Introduction to scalaz-stream]
-(https://gist.github.com/djspiewak/d93a9c4983f63721c41c) gist by [Daniel Spiewak]
+* 2015-03-22: [Introduction to scalaz-stream](https://gist.github.com/djspiewak/d93a9c4983f63721c41c) gist by [Daniel Spiewak]
 * 2014-12-24: [Using wye and tee with scalaz-stream](http://appddeevvmeanderings.blogspot.com/2014/12/using-wye-and-tee-with-scalaz-stream.html) blog post by [Devon Miller]
 * 2014-12-10: [Connecting akka actors to scalaz-streams](http://stew.vireo.org/posts/scalaz-streams-and-actors/) blog post by [Mike (stew) O'Connor]
 * 2014-09-15: [Scalaz Stream - a Functional Reactive Programming Tutorial](http://www.chrisstucchio.com/blog/2014/scalaz_streaming_tutorial.html) by [Chris Stucchio]
