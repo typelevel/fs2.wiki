@@ -1,7 +1,7 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to scalaz-stream. You are encouraged to add your own or missing content this list!
-* 2018-04-06: [Declarative Control Flow with fs2 Stream](https://www.youtube.com/watch?v=YSN__0VEsaw) [Fabio Labella]
-* 2018-03-20: [Compose your program flow with Stream](https://www.youtube.com/watch?v=x3GLwl1FxcA) [Fabio Labella]
-* 2017-11-22: [FS2 Internals: Performance](https://www.youtube.com/watch?v=TXxzMF14pxU) from scale.bythebay.io by [Michael Pilquist].
+* 2018-04-06: [Declarative Control Flow with fs2 Stream](https://www.youtube.com/watch?v=YSN__0VEsaw) by [Fabio Labella](https://github.com/SystemFw)
+* 2018-03-20: [Compose your program flow with Stream](https://www.youtube.com/watch?v=x3GLwl1FxcA) by [Fabio Labella](https://github.com/SystemFw)
+* 2017-11-22: [FS2 Internals: Performance](https://www.youtube.com/watch?v=TXxzMF14pxU) from scale.bythebay.io by [Michael Pilquist]
 * 2016-11-13: [Compositional Streaming with FS2](https://www.youtube.com/watch?v=oFk8-a1FSP0) + [Slides](https://speakerdeck.com/mpilquist/compositional-streaming-with-fs2) by [Michael Pilquist]
 * 2016-06-15: [Intro to Functional Streams for Scala (FS2) - Part 3: Concurrency](https://www.youtube.com/watch?v=8YxcB6PIUDg) by [Michael Pilquist]
 * 2016-05-27: [Intro to Functional Streams for Scala (FS2) - Part 2: Chunks & Pipes](https://www.youtube.com/watch?v=HM0mOu5o2uA) by [Michael Pilquist]
