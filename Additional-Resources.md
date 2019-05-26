@@ -1,5 +1,4 @@
 This page lists blog posts, talks, or slides or any other material about or that is related to scalaz-stream. You are encouraged to add your own or missing content this list!
-* 2018-10-15: [Shared state in pure FP: when a state monad won’t do](https://vimeo.com/294736344) by [Fabio Labella](https://github.com/SystemFw)
 * 2018-04-06: [Declarative Control Flow with fs2 Stream](https://www.youtube.com/watch?v=YSN__0VEsaw) by [Fabio Labella](https://github.com/SystemFw)
 * 2018-03-20: [Compose your program flow with Stream](https://www.youtube.com/watch?v=x3GLwl1FxcA) by [Fabio Labella](https://github.com/SystemFw)
 * 2017-11-22: [FS2 Internals: Performance](https://www.youtube.com/watch?v=TXxzMF14pxU) from scale.bythebay.io by [Michael Pilquist]
